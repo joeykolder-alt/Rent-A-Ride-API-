@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RentARide.API/RentARide.API.csproj" />
+    <Project Path="src/RentARide.Application/RentARide.Application.csproj" />
+    <Project Path="src/RentARide.Domain/RentARide.Domain.csproj" />
+    <Project Path="src/RentARide.Infrastructure/RentARide.Infrastructure.csproj" />
+  </Folder>
+</Solution>
